@@ -10,7 +10,7 @@ path = "src/main.rs"
 [dependencies]
 totp-rs = "6"
 keyring = "4"
-rpassword = "7"
+rpassword = "8"
 
 [profile.release]
 opt-level = "s"
